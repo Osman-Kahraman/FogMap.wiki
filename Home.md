@@ -183,7 +183,7 @@ User moves → coordinates saved → fog cleared
 
 FogMap detects visited countries using:
 
-## 1. CLGeocoder
+### 1. CLGeocoder
 
 <ul>
     <li>Reverse geocoding</li>
@@ -191,43 +191,12 @@ FogMap detects visited countries using:
     <li>Requires internet</li>
 </ul>
 
-## 2. Polygon Engine (Fallback)
+### 2. Polygon Engine (Fallback)
 
 <ul>
     <li>Offline support</li>
     <li>More accurate borders</li>
     <li>Uses country polygon data</li>
-</ul>
-
-# Passport System
-
-<ul>
-    <li>Each visited country is stored</li>
-    <li>Displayed as visual stamps</li>
-    <li>Synced with Firestore</li>
-    <li>Animated unlock effect</li>
-</ul>
-
-#  iCloud Backup
-
-FogMap supports iCloud sync:
-<ul>
-    <li>Stores unlocked locations</li>
-    <li>Uses CloudKit</li>
-    <li>Manual + auto sync options</li>
-</ul>
-
-<p align="center">
-    ⚠️ Requires Apple Developer account
-</p>
-
-# Exploration Stats
-
-FogMap tracks:
-<ul>
-    <li>Total countries visited</li>
-    <li>Map explored percentage</li>
-    <li>Travel progression</li>
 </ul>
 
 # Architecture Overview
@@ -255,19 +224,7 @@ FogMap tracks:
   </tr>
 </table>
 
-# Contributing
-
-Contributions are welcome!
-
-### Steps
-1. Fork repository
-2. Clone your fork
-3. Create a feature branch
-4. Commit changes
-5. Push
-6. Open Pull Request
-
-<h2 align="center">Contribution Guidelines</h2>
+<h1 align="center">Contribution Guidelines</h1>
 
 <ul align="center">
   <li>Follow SwiftUI best practices</li>
