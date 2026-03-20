@@ -224,7 +224,7 @@ FogMap detects visited countries using:
   </tr>
 </table>
 
-<h1 align="center">Contribution Guidelines</h1>
+# Contribution Guidelines
 
 <ul align="center">
   <li>Follow SwiftUI best practices</li>
