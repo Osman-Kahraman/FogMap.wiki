@@ -27,7 +27,7 @@
 
 Login:
 <p align="center">
-    <img width="300" src="https://github.com/user-attachments/assets/d50abf6f-b83e-4572-86b6-ebfd2aac0dc7" />
+    <img width="300" src="https://github.com/user-attachments/assets/5edfd7f7-f178-4cac-9a1b-15b4f4524f30" />
 </p>
 
 Signup:
