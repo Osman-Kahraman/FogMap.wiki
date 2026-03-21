@@ -7,7 +7,7 @@
 ## Home
 
 <p align="center">
-    FogMap is a location-based exploration app where the world starts hidden — and only becomes visible as you explore it.
+    FogMap is a location-based exploration app where the world starts hidden and only becomes visible as you explore it.
 </p>
 
 ### Features
