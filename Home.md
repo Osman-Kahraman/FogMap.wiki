@@ -85,6 +85,10 @@ FogMap/
 │   ├── Components/                # Reusable UI components
 │   │   └── MapViewRepresentable.swift
 │   │
+│   ├── Animations/                # Animations for fading
+│   │   ├── InAnimationView.swift
+│   │   └── OutAnimationView.swift
+│   │
 │   ├── ContentView.swift          # Root TabView
 │   ├── LeaderboardView.swift      # Leaderboard screen
 │   ├── LoginView.swift            # Login screen
